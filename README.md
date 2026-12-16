@@ -318,21 +318,8 @@ Este archivo contiene la configuración documentada del switch SW1 y sirve como 
 
 La documentación de estas configuraciones complementa las capturas de pantalla y facilita la revisión técnica del laboratorio.
 
-## 🎥 12. Video de demostración
 
-El siguiente video presenta la demostración del laboratorio y permite complementar las evidencias documentadas en este repositorio.
-
-<p align="center">
-  <a href="https://youtu.be/-LEGZHsq84I">
-    <img src="https://img.youtube.com/vi/-LEGZHsq84I/hqdefault.jpg" alt="Video de demostración del laboratorio AAA RADIUS NPS" width="700">
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://youtu.be/-LEGZHsq84I"><strong>▶ Ver video de demostración en YouTube</strong></a>
-</p>
-
-## ✅ 13. Conclusiones
+## ✅ 12. Conclusiones
 
 Con este laboratorio pude trabajar con la configuración de dispositivos Cisco y la implementación de un entorno de autenticación centralizada mediante RADIUS y Windows Server NPS. También pude documentar el direccionamiento IP, organizar las pruebas de usuarios y privilegios y revisar las evidencias de conectividad y autenticación.
 
